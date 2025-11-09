@@ -1,0 +1,12 @@
+**Database Name: ums**
+
+
+**Admin Login Details**
+
+Username: admin
+Password: 123
+
+**Faculty Login Details**
+
+Username: faculty
+Password: 123
